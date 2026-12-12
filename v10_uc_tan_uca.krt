@@ -1,0 +1,25 @@
+kutuphane "zeka"
+kutuphane "bilim"
+kutuphane "olgun"
+
+fonksiyon topla(a, b)
+    tut toplam = a + b
+    dondur toplam
+bitir
+
+dene
+    tut sonuc = topla(15, 25)
+yakala hata
+    tut sonuc = -1
+bitir
+
+sinif Modül
+    tut ad = "çekirdek"
+bitir
+
+tut m = yeni Modül(sürüm="v10")
+m.durum = "hazır"
+
+dongu 2 yap
+    tut tur_sayaci = adim
+bitir
